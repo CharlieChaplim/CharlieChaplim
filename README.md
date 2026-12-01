@@ -167,6 +167,12 @@ These projects represent different stages of my development journey.
 
 <div align="center">
 
+<img height="170em" src="https://github-stats-extended.vercel.app/api?username=CharlieChaplim&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CharlieChaplim&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br>
+
 <img src="https://streak-stats.demolab.com?user=CharlieChaplim&theme=tokyonight&hide_border=true" />
 
 </div>
@@ -177,20 +183,9 @@ These projects represent different stages of my development journey.
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CharlieChaplim&theme=tokyo-night&hide_border=true)](https://github.com/CharlieChaplim)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CharlieChaplim&theme=tokyo-night&hide_border=true)](https://github.com/CharlieChaplim)
 
 </div>
-
-<!--
-Uncomment this section if your contribution snake
-workflow is configured and the SVG exists.
-
-<div align="center">
-
-![Contribution Snake](https://raw.githubusercontent.com/CharlieChaplim/CharlieChaplim/output/github-contribution-grid-snake-dark.svg)
-
-</div>
--->
 
 ---
 
